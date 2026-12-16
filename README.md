@@ -9,5 +9,6 @@ Second assignment of my Data Science Internship at Skill Spectrum. This assignme
 5. Paragraph Tokenizer & Word Frequency Counter
 
 **Tools Used**
+
 Python
 Google Colab
